@@ -91,7 +91,7 @@ export default function AboutPage() {
           </p>
 
           <a
-            href="https://www.threads.com/@surim_studio"
+            href="https://www.threads.com/@mightybooks_surim"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-sm font-medium underline underline-offset-4 text-emerald-800 hover:text-emerald-600"

@@ -14,8 +14,8 @@ export default function Head() {
           
           // 1. 수림 스튜디오 공식 SNS
           "sameAs": [
-            "https://www.instagram.com/surim_studio",
-            "https://www.threads.net/@surim_studio"
+            "https://www.instagram.com/mightybooks_surim",
+            "https://www.threads.net@mightybooks_surim"
           ],
 
           "founder": {
@@ -25,8 +25,8 @@ export default function Head() {
             
             // 2. 작가님 개인(파란딱지) SNS - 위치 수정됨 (founder 객체 안으로 들어옴)
             "sameAs": [
-              "https://www.instagram.com/roseandfox_15th",
-              "https://www.threads.net/@roseandfox_15th"
+              "https://www.instagram.com/surim_studio",
+              "https://www.threads.net/@/surim_studio"
             ]
           }, // founder 닫는 괄호 위치 여기로 이동
 
