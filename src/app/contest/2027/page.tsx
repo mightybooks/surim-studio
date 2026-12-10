@@ -402,11 +402,11 @@ export default function Contest2027Page() {
             제4회 문수림배 문예경연대회의 심사 결과와 심사평을 확인해 주세요.
           </p>
           <Link
-            href="/contest/2027/apply"
+            href="#results"
             className="mt-6 inline-flex items-center justify-center rounded-xl bg-emerald-900 px-6 py-3 font-medium text-white transition hover:bg-emerald-800"
           >
-                심사 결과 보기
-              </Link>
+            심사 결과 보기
+          </Link>
         </section>
       </section>
     </main>
